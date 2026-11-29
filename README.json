@@ -267,7 +267,7 @@
                     "open_issues": 28,
                     "owner": "googleprojectzero",
                     "repo": "Jackalope",
-                    "stars": 1393,
+                    "stars": 1395,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:15:12.081Z"
@@ -351,7 +351,7 @@
                     "open_issues": 170,
                     "owner": "googleprojectzero",
                     "repo": "winafl",
-                    "stars": 2629,
+                    "stars": 2630,
                     "topics": [
                       "afl",
                       "fuzzing",
@@ -585,7 +585,7 @@
                     "open_issues": 0,
                     "owner": "ant4g0nist",
                     "repo": "ManuFuzzer",
-                    "stars": 184,
+                    "stars": 185,
                     "topics": [
                       "apple",
                       "fuzzing",
@@ -662,10 +662,10 @@
                     "language": "Ruby",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-27T18:00:03Z",
-                    "open_issues": 599,
+                    "open_issues": 602,
                     "owner": "rapid7",
                     "repo": "metasploit-framework",
-                    "stars": 39694,
+                    "stars": 39701,
                     "topics": [
                       "hacktoberfest"
                     ]
@@ -1251,11 +1251,11 @@
                     "id": 32944298,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T02:46:40Z",
-                    "open_issues": 53,
+                    "last_commit": "2026-11-29T02:47:27Z",
+                    "open_issues": 51,
                     "owner": "Z3Prover",
                     "repo": "z3",
-                    "stars": 13005,
+                    "stars": 13010,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:15:12.081Z"
@@ -1306,7 +1306,7 @@
                         "open_issues": 76,
                         "owner": "longld",
                         "repo": "peda",
-                        "stars": 6173,
+                        "stars": 6171,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T06:15:12.081Z"
@@ -1334,7 +1334,7 @@
                         "open_issues": 0,
                         "owner": "google",
                         "repo": "binnavi",
-                        "stars": 2883,
+                        "stars": 2882,
                         "topics": [
                           "analysis",
                           "binnavi",
@@ -1361,7 +1361,7 @@
                         "open_issues": 353,
                         "owner": "capstone-engine",
                         "repo": "capstone",
-                        "stars": 9225,
+                        "stars": 9229,
                         "topics": [
                           "arm",
                           "arm64",
@@ -1460,11 +1460,11 @@
                     "id": 1663468,
                     "language": "JavaScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T21:13:34Z",
-                    "open_issues": 464,
+                    "last_commit": "2026-11-28T16:09:22Z",
+                    "open_issues": 463,
                     "owner": "mozilla",
                     "repo": "pdf.js",
-                    "stars": 54201,
+                    "stars": 54207,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:15:12.081Z"
@@ -1568,7 +1568,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:58:31.454Z",
+    "last_updated": "2026-11-29T03:05:16.331Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of fuzzing resources ( Books, courses - free and paid, videos, tools, tutorials and vulnerable applications to practice on ) for learning Fuzzing and initial phases of Exploit Development like root cause analysis.",
@@ -1580,7 +1580,7 @@
       "open_issues": 12,
       "owner": "secfigo",
       "repo": "Awesome-Fuzzing",
-      "stars": 5958,
+      "stars": 5959,
       "topics": [
         "awesome",
         "awesome-list",
