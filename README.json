@@ -23,7 +23,7 @@
                     "open_issues": 11,
                     "owner": "RPISEC",
                     "repo": "MBE",
-                    "stars": 6112,
+                    "stars": 6113,
                     "topics": [
                       "ctf",
                       "exploitation",
@@ -179,7 +179,7 @@
                     "open_issues": 24,
                     "owner": "google",
                     "repo": "fuzzing",
-                    "stars": 3790,
+                    "stars": 3791,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:15:12.081Z"
@@ -394,7 +394,7 @@
                     "language": "C",
                     "license": "Apache-2.0",
                     "last_commit": "2024-03-13T14:14:57Z",
-                    "open_issues": 22,
+                    "open_issues": 21,
                     "owner": "aflgo",
                     "repo": "aflgo",
                     "stars": 563,
@@ -439,7 +439,7 @@
                     "open_issues": 32,
                     "owner": "google",
                     "repo": "honggfuzz",
-                    "stars": 3418,
+                    "stars": 3417,
                     "topics": [
                       "c",
                       "fuzzing",
@@ -661,11 +661,11 @@
                     "id": 2293158,
                     "language": "Ruby",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T18:00:03Z",
-                    "open_issues": 606,
+                    "last_commit": "2026-12-01T09:07:42Z",
+                    "open_issues": 601,
                     "owner": "rapid7",
                     "repo": "metasploit-framework",
-                    "stars": 39713,
+                    "stars": 39724,
                     "topics": [
                       "hacktoberfest"
                     ]
@@ -1014,11 +1014,11 @@
                     "id": 44087204,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T18:39:29Z",
-                    "open_issues": 659,
+                    "last_commit": "2026-12-01T10:55:34Z",
+                    "open_issues": 664,
                     "owner": "google",
                     "repo": "syzkaller",
-                    "stars": 6425,
+                    "stars": 6424,
                     "topics": [
                       "fuzz-testing",
                       "fuzzer",
@@ -1118,8 +1118,8 @@
                     "id": 333867901,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T02:59:41Z",
-                    "open_issues": 55,
+                    "last_commit": "2026-11-30T06:05:46Z",
+                    "open_issues": 56,
                     "owner": "CodeIntelligenceTesting",
                     "repo": "jazzer",
                     "stars": 1276,
@@ -1251,11 +1251,11 @@
                     "id": 32944298,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-30T03:27:10Z",
-                    "open_issues": 59,
+                    "last_commit": "2026-12-01T08:59:35Z",
+                    "open_issues": 51,
                     "owner": "Z3Prover",
                     "repo": "z3",
-                    "stars": 13016,
+                    "stars": 13026,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:15:12.081Z"
@@ -1358,7 +1358,7 @@
                         "language": "C",
                         "license": null,
                         "last_commit": "2026-11-26T16:24:02Z",
-                        "open_issues": 353,
+                        "open_issues": 354,
                         "owner": "capstone-engine",
                         "repo": "capstone",
                         "stars": 9230,
@@ -1460,11 +1460,11 @@
                     "id": 1663468,
                     "language": "JavaScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T19:49:49Z",
-                    "open_issues": 458,
+                    "last_commit": "2026-11-30T13:54:30Z",
+                    "open_issues": 460,
                     "owner": "mozilla",
                     "repo": "pdf.js",
-                    "stars": 54206,
+                    "stars": 54210,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:15:12.081Z"
@@ -1485,7 +1485,7 @@
                     "open_issues": 5,
                     "owner": "google",
                     "repo": "fuzzer-test-suite",
-                    "stars": 1471,
+                    "stars": 1470,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:15:12.081Z"
@@ -1568,7 +1568,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:29:52.916Z",
+    "last_updated": "2026-12-01T10:57:24.257Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of fuzzing resources ( Books, courses - free and paid, videos, tools, tutorials and vulnerable applications to practice on ) for learning Fuzzing and initial phases of Exploit Development like root cause analysis.",
@@ -1580,7 +1580,7 @@
       "open_issues": 12,
       "owner": "secfigo",
       "repo": "Awesome-Fuzzing",
-      "stars": 5958,
+      "stars": 5960,
       "topics": [
         "awesome",
         "awesome-list",
